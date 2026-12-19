@@ -16,7 +16,7 @@ spec:
   spec:
     containers:
     - name: ecommstorecontainer
-      image: krishna/ecomm_store
+      image: psvrk45/ecomm_store
       ports:
       - containerPort: 80
 ---
